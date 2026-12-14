@@ -8,8 +8,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Itim&size=28&duration=7000&pause=8000&color=E4B46C&center=true&vCenter=true&width=760&height=60&lines=Under+the+moonlight%2C+my+heart+is+fluttering.;Let's+go+dance+under+the+milky+way+let's+go.;%E2%80%94+ROS%C3%89" /><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Itim&size=28&duration=7000&pause=8000&color=6C3C24&center=true&vCenter=true&width=760&height=60&lines=Under+the+moonlight%2C+my+heart+is+fluttering.;Let's+go+dance+under+the+milky+way+let's+go.;%E2%80%94+ROS%C3%89" /><img src="https://readme-typing-svg.demolab.com?font=Itim&size=28&duration=7000&pause=8000&color=E4B46C&center=true&vCenter=true&width=760&height=60&lines=Under+the+moonlight%2C+my+heart+is+fluttering.;Let's+go+dance+under+the+milky+way+let's+go.;%E2%80%94+ROS%C3%89" alt="Under the moonlight, my heart is fluttering. — ROSÉ" /></picture>
 </a>
 
-<a href="https://open.spotify.com/track/5OdI6v2L7Aez4cclpbojiZ"><img src="https://img.shields.io/badge/stay_a_little_longer-ROS%C3%89-9C543C?style=for-the-badge&logo=spotify&logoColor=1DB954&labelColor=100705" alt="Listen to stay a little longer by ROSÉ on Spotify" /></a>
-
 </div>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/user-round.svg?color=%23E4B46C&height=24" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/user-round.svg?color=%236C3C24&height=24" /><img src="https://api.iconify.design/lucide/user-round.svg?color=%23E4B46C&height=24" height="24" align="top" alt="" /></picture> About Me
