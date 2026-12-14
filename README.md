@@ -18,15 +18,14 @@ ship it with CI/CD, and cover it with tests so it keeps working.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/code-xml.svg?color=%23E4B46C&height=24" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/code-xml.svg?color=%236C3C24&height=24" /><img src="https://api.iconify.design/lucide/code-xml.svg?color=%23E4B46C&height=24" height="24" align="top" alt="" /></picture> Tech Stack
 
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Claravel%2Cphp%2Cpython%2Creact%2Cts%2Ctailwind%2Cvite&theme=dark&perline=8" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Claravel%2Cphp%2Cpython%2Creact%2Cts%2Ctailwind%2Cvite&theme=light&perline=8" /><img src="https://skillicons.dev/icons?i=go,laravel,php,python,react,ts,tailwind,vite&theme=dark&perline=8" alt="Go, Laravel, PHP, Python, React, TypeScript, Tailwind CSS, Vite" /></picture>
-<br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Cpostgres%2Credis%2Cdocker%2Cgitlab%2Cgithubactions%2Clinux&theme=dark&perline=8" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Cpostgres%2Credis%2Cdocker%2Cgitlab%2Cgithubactions%2Clinux&theme=light&perline=8" /><img src="https://skillicons.dev/icons?i=flutter,dart,postgres,redis,docker,gitlab,githubactions,linux&theme=dark&perline=8" alt="Flutter, Dart, PostgreSQL, Redis, Docker, GitLab, GitHub Actions, Linux" /></picture>
-<br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=playwright%2Cvitest%2Cfigma%2Cgit%2Ccpp&theme=dark&perline=8" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=playwright%2Cvitest%2Cfigma%2Cgit%2Ccpp&theme=light&perline=8" /><img src="https://skillicons.dev/icons?i=playwright,vitest,figma,git,cpp&theme=dark&perline=8" alt="Playwright, Vitest, Figma, Git, C++" /></picture>
-
-</div>
+<table>
+<tr><td><b>Backend</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cnodejs%2Cphp%2Claravel%2Cpython&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cnodejs%2Cphp%2Claravel%2Cpython&theme=light" /><img height="40" src="https://skillicons.dev/icons?i=go,nodejs,php,laravel,python&theme=dark" alt="Go, Node.js, PHP, Laravel, Python" /></picture></td></tr>
+<tr><td><b>Frontend</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Ctailwind%2Cvite&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Ctailwind%2Cvite&theme=light" /><img height="40" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite&theme=dark" alt="TypeScript, React, Next.js, Tailwind CSS, Vite" /></picture></td></tr>
+<tr><td><b>Mobile</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart&theme=light" /><img height="40" src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Flutter, Dart" /></picture></td></tr>
+<tr><td><b>Data</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Credis&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Credis&theme=light" /><img height="40" src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="PostgreSQL, Redis" /></picture></td></tr>
+<tr><td><b>DevOps</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgitlab%2Cgithubactions%2Clinux&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgitlab%2Cgithubactions%2Clinux&theme=light" /><img height="40" src="https://skillicons.dev/icons?i=docker,gitlab,githubactions,linux&theme=dark" alt="Docker, GitLab, GitHub Actions, Linux" /></picture></td></tr>
+<tr><td><b>Testing</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=playwright%2Cvitest&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=playwright%2Cvitest&theme=light" /><img height="40" src="https://skillicons.dev/icons?i=playwright,vitest&theme=dark" alt="Playwright, Vitest" /></picture></td></tr>
+</table>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/sparkles.svg?color=%23E4B46C&height=24" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/sparkles.svg?color=%236C3C24&height=24" /><img src="https://api.iconify.design/lucide/sparkles.svg?color=%23E4B46C&height=24" height="24" align="top" alt="" /></picture> What I Bring
 
@@ -35,13 +34,13 @@ ship it with CI/CD, and cover it with tests so it keeps working.
 <td width="50%" valign="top">
 
 **<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/server.svg?color=%23CC9C6C&height=18" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/server.svg?color=%2384543C&height=18" /><img src="https://api.iconify.design/lucide/server.svg?color=%23CC9C6C&height=18" height="18" align="top" alt="" /></picture> Backend & APIs**<br/>
-REST APIs in Go (Gin, GORM) and Laravel, OAuth2 / JWT auth, role-based access, background jobs and schedulers.
+REST APIs in Go (Gin, GORM), Node.js and Laravel, OAuth2 / JWT auth, role-based access, background jobs and schedulers.
 
 </td>
 <td width="50%" valign="top">
 
 **<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/layout-dashboard.svg?color=%23CC9C6C&height=18" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/layout-dashboard.svg?color=%2384543C&height=18" /><img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%23CC9C6C&height=18" height="18" align="top" alt="" /></picture> Web Frontend**<br/>
-Responsive dashboards in React + TypeScript with Tailwind, shadcn/ui and TanStack Query · Router · Table: forms, maps and charts.
+Responsive dashboards in React + TypeScript and Next.js with Tailwind, shadcn/ui and TanStack Query · Router · Table: forms, maps and charts.
 
 </td>
 </tr>
