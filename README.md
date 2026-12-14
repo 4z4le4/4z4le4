@@ -5,14 +5,16 @@
 <br/>
 
 <a href="https://github.com/4z4le4">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Itim&size=34&duration=2500&pause=1500&color=E4B46C&center=true&vCenter=true&width=640&height=60&lines=Hello+World!+I'm+4z4le4;Full-Stack+Developer;From+database+to+deploy." /><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Itim&size=34&duration=2500&pause=1500&color=6C3C24&center=true&vCenter=true&width=640&height=60&lines=Hello+World!+I'm+4z4le4;Full-Stack+Developer;From+database+to+deploy." /><img src="https://readme-typing-svg.demolab.com?font=Itim&size=34&duration=2500&pause=1500&color=E4B46C&center=true&vCenter=true&width=640&height=60&lines=Hello+World!+I'm+4z4le4;Full-Stack+Developer;From+database+to+deploy." alt="Hello World, I'm 4z4le4 — Full-Stack Developer" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Itim&size=34&duration=2500&pause=1500&color=E4B46C&center=true&vCenter=true&width=640&height=60&lines=Hello+World!+I'm+4z4le4;Now+playing%3A+stay+a+little+longer;by+ROS%C3%89" /><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Itim&size=34&duration=2500&pause=1500&color=6C3C24&center=true&vCenter=true&width=640&height=60&lines=Hello+World!+I'm+4z4le4;Now+playing%3A+stay+a+little+longer;by+ROS%C3%89" /><img src="https://readme-typing-svg.demolab.com?font=Itim&size=34&duration=2500&pause=1500&color=E4B46C&center=true&vCenter=true&width=640&height=60&lines=Hello+World!+I'm+4z4le4;Now+playing%3A+stay+a+little+longer;by+ROS%C3%89" alt="Hello World! I'm 4z4le4 — now playing: stay a little longer by ROSÉ" /></picture>
 </a>
+
+<a href="https://open.spotify.com/track/5OdI6v2L7Aez4cclpbojiZ"><img src="https://img.shields.io/badge/stay_a_little_longer-ROS%C3%89-9C543C?style=for-the-badge&logo=spotify&logoColor=1DB954&labelColor=100705" alt="Listen to stay a little longer by ROSÉ on Spotify" /></a>
 
 </div>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/user-round.svg?color=%23E4B46C&height=24" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/user-round.svg?color=%236C3C24&height=24" /><img src="https://api.iconify.design/lucide/user-round.svg?color=%23E4B46C&height=24" height="24" align="top" alt="" /></picture> About Me
 
-Full-stack developer with **1+ year shipping production systems**: web, mobile and real-time.
+Full-stack developer **shipping production systems**: web, mobile and real-time.
 I take a feature from idea to production on my own: design the database and API, build the UI,
 ship it with CI/CD, and cover it with tests so it keeps working.
 
