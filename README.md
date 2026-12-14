@@ -8,25 +8,20 @@
 
 </div>
 
-## 💫 About Me
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%2370a5fd&height=24" height="24" align="top" alt="" /> About Me
 
-- 🎓 Computer Engineering student at **Chiang Mai University**
-- 🔭 Working on **[LEAPx](https://github.com/4z4le4/LEAPx)** and the backend for **LEAP** with [@project-cpe-805](https://github.com/project-cpe-805)
-- 🌐 Helping out with the engineering faculty website at [@website-eng-cmu](https://github.com/website-eng-cmu)
-- 🌱 Started with C++, now building web apps with JavaScript / TypeScript
+- Computer Engineering student at **Chiang Mai University**
+- Working on **[LEAPx](https://github.com/4z4le4/LEAPx)** and the backend for **LEAP** with [@project-cpe-805](https://github.com/project-cpe-805)
+- Helping out with the engineering faculty website at [@website-eng-cmu](https://github.com/website-eng-cmu)
+- Started with C++, now building web apps with JavaScript / TypeScript
 
-## 💻 Tech Stack
+## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%2370a5fd&height=24" height="24" align="top" alt="" /> Tech Stack
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Processing](https://img.shields.io/badge/Processing-006699?style=for-the-badge&logo=processingfoundation&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<a href="https://github.com/4z4le4?tab=repositories">
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts,py,java,processing,arduino,git&theme=dark&perline=8" alt="C++, JavaScript, TypeScript, Python, Java, Processing, Arduino, Git" />
+</a>
 
-## 📊 GitHub Stats
+## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%2370a5fd&height=24" height="24" align="top" alt="" /> GitHub Stats
 
 <div align="center">
 
@@ -37,7 +32,7 @@
 
 </div>
 
-## ✍️ Random Dev Quote
+## <img src="https://api.iconify.design/lucide/quote.svg?color=%2370a5fd&height=24" height="24" align="top" alt="" /> Random Dev Quote
 
 <div align="center">
 
