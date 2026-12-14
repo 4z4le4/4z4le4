@@ -83,4 +83,4 @@ RAG search with embeddings and pgvector, and MCP servers that connect LLMs to in
 </tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:100705%2C100:9C543C&height=120&section=footer" /><source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:E4CC9C%2C100:CC9C6C&height=120&section=footer" /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:100705,100:9C543C&height=120&section=footer" width="100%" alt="" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:9C543C%2C100:100705&height=60&section=footer" /><source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:CC9C6C%2C100:E4CC9C&height=60&section=footer" /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:9C543C,100:100705&height=60&section=footer" width="100%" alt="" /></picture>
