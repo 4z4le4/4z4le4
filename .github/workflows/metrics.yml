@@ -1,0 +1,24 @@
+# Renders metrics.isocalendar.svg for the profile README with lowlighter/metrics.
+# Needs a repository secret METRICS_TOKEN: a classic personal access token with no scopes.
+name: Metrics
+on:
+  schedule: [{ cron: "0 17 * * *" }] # daily, 00:00 Bangkok time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/metrics.yml"]
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.isocalendar.svg
+          base: ""
+          config_timezone: Asia/Bangkok
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
